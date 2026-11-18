@@ -1137,6 +1137,30 @@ window.CONNECT_HUB_EMPLOYEES = [
         "email":  "alexander.fessler@impact-advisors.com"
     },
     {
+        "name":  "Alan Regalado",
+        "serviceLine":  "Operational Excellence",
+        "title":  "Consultant",
+        "location":  "Mexico City",
+        "linkedin":  "",
+        "email":  "alan.regaldo@impact-advisors.com"
+    },
+    {
+        "name":  "Alejandra Rodriguez Olvera",
+        "serviceLine":  "Other Margin Improvement",
+        "title":  "Consultant",
+        "location":  "Mexico City",
+        "linkedin":  "",
+        "email":  "alejandra.rodriguez@impact-advisors.com"
+    },
+    {
+        "name":  "Andrea Corona",
+        "serviceLine":  "Operational Excellence",
+        "title":  "Consultant",
+        "location":  "Mexico City",
+        "linkedin":  "",
+        "email":  "andrea.corona@impact-advisors.com"
+    },
+    {
         "name":  "Ally Meins",
         "serviceLine":  "RCMI - Oracle Health",
         "title":  "Consultant",
@@ -1423,6 +1447,14 @@ window.CONNECT_HUB_EMPLOYEES = [
         "location":  "Chicago",
         "linkedin":  "https://www.linkedin.com/in/sharon-de-waard-16962a3/",
         "email":  "sharonkowar.dewaard@impact-advisors.com"
+    },
+    {
+        "name":  "Sierra Rotella",
+        "serviceLine":  "Supply Chain",
+        "title":  "Managing Consultant",
+        "location":  "New York",
+        "linkedin":  "",
+        "email":  "sierra.rotella@impact-advisors.com"
     },
     {
         "name":  "Talia Katzke",
