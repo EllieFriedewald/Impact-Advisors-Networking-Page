@@ -67,7 +67,7 @@ window.CONNECT_HUB_PRACTICES = [
   {
     id: "revenue-cycle-margin-improvement-oracle-health",
     name: "RCMI - Oracle Health",
-    rosterKey: "Revenu Cycle Margin Improvement - Oracle Health",
+    rosterKey: "RCMI - Oracle Health",
     title: "What is Revenue Cycle Margin Improvement – Oracle Health?",
     paragraphs: [
       "Revenue Cycle Margin Improvement – Oracle Health helps a healthcare organization improve financial and administrative performance within its Oracle Health revenue-cycle systems and workflows. Organizations use this service when system configuration, work processes, or reporting limitations affect payment, staff efficiency, or the patient financial experience.",

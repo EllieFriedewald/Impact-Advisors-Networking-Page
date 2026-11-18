@@ -5,7 +5,7 @@ const titleRank = new Map([
   ["Managing Consultant", 6], ["Senior Consultant", 7], ["Consultant", 8], ["Analyst", 9]
 ]);
 const serviceLineLabels = new Map([
-  ["Revenu Cycle Margin Improvement - Oracle Health", "RCMI - Oracle Health"]
+  ["RCMI - Oracle Health", "RCMI - Oracle Health"]
 ]);
 
 const { people, employeeKey, getHeadshotUrl, buildOutlookMeetingUrl } = window.ConnectHubData;
