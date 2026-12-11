@@ -97,14 +97,6 @@ window.CONNECT_HUB_EMPLOYEES = [
         "email":  "mitchell.brittain@impact-advisors.com"
     },
     {
-        "name":  "Morgan Ledford",
-        "serviceLine":  "Supply Chain",
-        "title":  "Senior Consultant",
-        "location":  "Wisconsin",
-        "linkedin":  "https://www.linkedin.com/in/morgan-ledford-8a2470215/",
-        "email":  "morgan.ledford@impact-advisors.com"
-    },
-    {
         "name":  "Isabella Diruscio",
         "serviceLine":  "Supply Chain",
         "title":  "Senior Consultant",
