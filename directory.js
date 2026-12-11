@@ -160,7 +160,7 @@ function renderProfiles() {
 }
 
 function init() {
-  populateSelect(els.serviceLineFilter, people.flatMap((person) => person.serviceLines), "All Service Lines", displayServiceLine);
+  populateSelect(els.serviceLineFilter, people.flatMap((person) => person.serviceLines), "All Services", displayServiceLine);
   populateSelect(els.titleFilter, people.map((person) => person.title), "All Titles");
   populateSelect(els.locationFilter, people.map((person) => person.location), "All Locations");
   els.heroTotalPeople.textContent = String(people.length);
