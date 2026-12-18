@@ -731,16 +731,6 @@ window.CONNECT_HUB_EMPLOYEES = [
         "email":  "melissa.lingle@impact-advisors.com"
     },
     {
-        "name":  "Tony Ladas",
-        "serviceLines":  [
-                             "Labor"
-                         ],
-        "title":  "Senior Consultant",
-        "location":  "Chicago",
-        "linkedin":  "https://www.linkedin.com/in/tonyladas/",
-        "email":  "tony.ladas@impact-advisors.com"
-    },
-    {
         "name":  "Ryan Smith",
         "serviceLines":  [
                              "RCMI - Oracle Health"
@@ -1853,7 +1843,7 @@ window.CONNECT_HUB_EMPLOYEES = [
     {
         "name":  "Carla Ortiz",
         "serviceLines":  [
-                             "Supply Chain"
+                             "Operations"
                          ],
         "title":  "Director",
         "location":  "Mexico City",
