@@ -1401,14 +1401,6 @@ window.CONNECT_HUB_EMPLOYEES = [
         "email":  "morgan.bagwell@impact-advisors.com"
     },
     {
-        "name":  "Oscar Narvaez Dardon",
-        "serviceLine":  "Payer Practice",
-        "title":  "Consultant",
-        "location":  "Mexico City",
-        "linkedin":  "https://www.linkedin.com/in/oscar-narvaez-dardon-2a6a24195/",
-        "email":  "oscar.narvaez@impact-advisors.com"
-    },
-    {
         "name":  "Phillip Bonsu",
         "serviceLine":  "Other Margin Improvement",
         "title":  "Consultant",
@@ -1487,5 +1479,13 @@ window.CONNECT_HUB_EMPLOYEES = [
         "location":  "Florida",
         "linkedin":  "https://www.linkedin.com/in/williamposey/",
         "email":  "william.posey@impact-advisors.com"
+    },
+    {
+        "name":  "Calra Ortiz",
+        "serviceLine":  "Operations",
+        "title":  "Director",
+        "location":  "Mexico City",
+        "linkedin":  "https://www.linkedin.com/in/carla-ortiz-md-aa3278283/es?originalSubdomain=mx",
+        "email":  "calra.ortiz@impact-advisors.com"
     }
 ];
