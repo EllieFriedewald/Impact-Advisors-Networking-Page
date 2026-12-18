@@ -508,7 +508,9 @@ if ($resolvedInputPath -ne $resolvedStoredPath) {
 $serviceLineCounts = [ordered]@{}
 $serviceLineAssignments = foreach ($record in $currentRecords) {
   foreach ($serviceLine in @($record.serviceLines)) {
-    [pscustomobject]@{ serviceLine = $serviceLine }
+    if (-not [string]::IsNullOrWhiteSpace($serviceLine)) {
+      [pscustomobject]@{ serviceLine = $serviceLine }
+    }
   }
 }
 foreach ($group in $serviceLineAssignments | Group-Object serviceLine | Sort-Object Name) {

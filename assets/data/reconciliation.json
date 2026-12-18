@@ -1,13 +1,25 @@
 {
     "sourceWorkbook":  "Strategy \u0026 Operations Service Lines v2.xlsx",
     "worksheet":  "Last Name",
-    "workbookRosterRows":  182,
-    "validExcelRows":  182,
-    "uniqueEmployees":  182,
-    "generatedWebsiteRecords":  182,
+    "workbookRosterRows":  186,
+    "validExcelRows":  186,
+    "uniqueEmployees":  186,
+    "generatedWebsiteRecords":  186,
     "duplicateOrInvalidRows":  0,
     "countByServiceLine":  {
-                               "":  182
+                               "Clinical Optimization":  5,
+                               "Health Plan Practice":  9,
+                               "Labor":  15,
+                               "Operational Excellence":  40,
+                               "Other Margin Improvement":  15,
+                               "Physician Enterprise Services":  15,
+                               "Quality":  8,
+                               "RCMI - Oracle Health":  15,
+                               "Revenue Cycle Managed Services":  16,
+                               "Revenue Cycle Margin Improvement":  21,
+                               "S\u0026O Admin":  2,
+                               "Supply Chain":  23,
+                               "Turnaround":  1
                            },
     "added":  [
 
