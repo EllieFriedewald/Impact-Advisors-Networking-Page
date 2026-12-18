@@ -595,7 +595,7 @@ window.CONNECT_HUB_EMPLOYEES = [
         "serviceLines":  [
                              "Health Plan Practice"
                          ],
-        "title":  "Managing Consultant",
+        "title":  "Associate Director",
         "location":  "New York",
         "linkedin":  "https://www.linkedin.com/in/sylvia-huq-22a808128/",
         "email":  "sylvia.huq@impact-advisors.com"
@@ -1039,16 +1039,6 @@ window.CONNECT_HUB_EMPLOYEES = [
         "location":  "Florida",
         "linkedin":  "https://www.linkedin.com/in/lauren-thompson-73545a68/",
         "email":  "lauren.thompson@impact-advisors.com"
-    },
-    {
-        "name":  "Nicole Orpano",
-        "serviceLines":  [
-                             "Revenue Cycle Margin Improvement"
-                         ],
-        "title":  "Senior Consultant",
-        "location":  "South Carolina",
-        "linkedin":  "https://www.linkedin.com/in/nicolelhaas/",
-        "email":  "nicole.orpano@impact-advisors.com"
     },
     {
         "name":  "Paul Sirakowski",
